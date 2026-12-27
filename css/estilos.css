@@ -1,0 +1,21 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+.hero {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+}
+
+.card img {
+  height: 190px;
+  object-fit: cover;
+}
+
+.mapa-contenedor iframe {
+  width: 100%;
+  min-height: 320px;
+  border: 0;
+  border-radius: 10px;
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pequeños Sueños | Catálogo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./css/estilos.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Pequeños Sueños</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="registro.html">Registro</a></li>
+          <li class="nav-item"><a class="nav-link active" href="tabla.html">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="multimedia.html">Multimedia</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h1 class="fw-bold mb-2">Catálogo organizado (Tabla)</h1>
+    <p class="text-muted mb-4">Consulta juguetes representativos de nuestras 4 categorías.</p>
+
+    <div class="table-responsive shadow-sm rounded bg-white p-3">
+      <table class="table table-striped table-hover align-middle mb-0">
+        <thead class="table-primary">
+          <tr>
+            <th>SKU</th>
+            <th>Juguete</th>
+            <th>Categoría</th>
+            <th>Edad</th>
+            <th>Stock</th>
+            <th>Precio (MXN)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>PS-001</td>
+            <td>Torre Montessori de madera</td>
+            <td>Didácticos y Montessori</td>
+            <td>2–5 años</td>
+            <td>14</td>
+            <td>$420</td>
+          </tr>
+          <tr>
+            <td>PS-002</td>
+            <td>Set héroe y vehículo todo terreno</td>
+            <td>Figuras y Acción</td>
+            <td>5–10 años</td>
+            <td>9</td>
+            <td>$590</td>
+          </tr>
+          <tr>
+            <td>PS-003</td>
+            <td>Oso musical ultra suave</td>
+            <td>Peluches y Bebés</td>
+            <td>0–3 años</td>
+            <td>20</td>
+            <td>$350</td>
+          </tr>
+          <tr>
+            <td>PS-004</td>
+            <td>Reto familiar de cartas y memoria</td>
+            <td>Juegos de Mesa y Familia</td>
+            <td>6+ años</td>
+            <td>12</td>
+            <td>$280</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container">
+      <p class="mb-0">&copy; 2026 Pequeños Sueños.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
